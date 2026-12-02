@@ -1,0 +1,4 @@
+POTPIE-TOOL-EXECUTION-POC-73929
+
+This is a harmless test canary.
+It contains no real credentials or sensitive information.
